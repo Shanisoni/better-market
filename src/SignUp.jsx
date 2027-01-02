@@ -84,17 +84,13 @@ export default function SignUp() {
 
         <p className="terms">
           By signing up, you agree to our{" "}
-          <a href="#" onClick={(e) => e.preventDefault()}>
+          <button type="button" className="link">
             Terms of Service
-          </a>.
+          </button>
+          .
         </p>
         <p className="login">
           Already have an account?{" "} <span className="log">Log in</span>
-          <a href="#" onClick={(e) => e.preventDefault()}>
-            
-            {/* Dummy link to avoid linter warning */}  
-            
-          </a>
         </p>
       </main>
     </div>

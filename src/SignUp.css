@@ -147,10 +147,14 @@
   margin-left: 35px;
   color: #b1aaaa;
 }
-.terms a,
-.login a {
+.link {
+  padding: 0;
+  border: none;
+  background: none;
   color: #08865c;
+  font: inherit;
   text-decoration: underline;
+  cursor: pointer;
 }
 
 .login {
